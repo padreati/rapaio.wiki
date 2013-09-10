@@ -5,4 +5,6 @@
 Now is under heavy development.
 
 However, to taste a little bit on how Rapaio will look like I prepared 
-a set of automatically generated tutorial pages. You can take a look [here](http://padreati.github.io/rapaio/)  
+a set of automatically generated tutorial pages. 
+
+You can take a look here for [Tutorial Pages](http://padreati.github.io/rapaio/)  
