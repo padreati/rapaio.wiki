@@ -2,5 +2,5 @@
 
 Using the previous link you can select the format of manual. 
 
-To read it directly online you can use this direct link:
+To read it directly online you can use this link:
 [Rapaio Manual - read on-line](https://aureliantutuianu.gitbooks.io/rapaio-manual/content/).
